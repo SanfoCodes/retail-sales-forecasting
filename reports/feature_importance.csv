@@ -1,0 +1,19 @@
+feature,increase_in_error
+Store's average for this weekday,0.2791
+Promotion running,0.0994
+Store's average over the last 8 weeks,0.0839
+Store's average daily sales,0.052
+Day of the week,0.0286
+Day of the month,0.0224
+Store closed the day before,0.02
+Store's usual promotion uplift,0.009
+School holiday,0.0049
+Store closed the day after,0.0047
+Distance to nearest competitor,0.0047
+Store type,0.003
+Week of the year,0.002
+Assortment level,0.0013
+Store is in the long-running coupon scheme,0.0012
+Month,0.0006
+Public holiday,0.0
+Year,0.0

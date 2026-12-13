@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rows": 1017209,
+    "stores": 1115,
+    "first_day": "2013-01-01",
+    "last_day": "2015-07-31",
+    "trading_days": 844338,
+    "share_of_days_closed": 0.1699,
+    "average_daily_sales_when_open": 6956.0,
+    "total_sales": 5873180623.0
+  },
+  "promotion": {
+    "average_sales_promo_days": 8216.0,
+    "average_sales_other_days": 5931.0,
+    "uplift_by_weekday": {
+      "Mon": 0.572,
+      "Tue": 0.442,
+      "Wed": 0.369,
+      "Thu": 0.323,
+      "Fri": 0.216
+    }
+  },
+  "backtest": [
+    {
+      "forecast_start": "2015-03-28",
+      "train_store_days": 729540,
+      "forecast_store_days": 37044,
+      "wape_baseline_weekday": 0.2076,
+      "rmspe_baseline_weekday": 0.2424,
+      "bias_baseline_weekday": -0.1255,
+      "wape_baseline_weekday_promo": 0.1183,
+      "rmspe_baseline_weekday_promo": 0.1606,
+      "bias_baseline_weekday_promo": -0.0546,
+      "wape_model": 0.0948,
+      "rmspe_model": 0.1263,
+      "bias_model": -0.0146
+    },
+    {
+      "forecast_start": "2015-05-09",
+      "train_store_days": 766584,
+      "forecast_store_days": 37472,
+      "wape_baseline_weekday": 0.147,
+      "rmspe_baseline_weekday": 0.2256,
+      "bias_baseline_weekday": 0.0119,
+      "wape_baseline_weekday_promo": 0.0957,
+      "rmspe_baseline_weekday_promo": 0.1409,
+      "bias_baseline_weekday_promo": -0.0389,
+      "wape_model": 0.0783,
+      "rmspe_model": 0.1073,
+      "bias_model": -0.0212
+    },
+    {
+      "forecast_start": "2015-06-20",
+      "train_store_days": 804056,
+      "forecast_store_days": 40282,
+      "wape_baseline_weekday": 0.1889,
+      "rmspe_baseline_weekday": 0.2731,
+      "bias_baseline_weekday": 0.0814,
+      "wape_baseline_weekday_promo": 0.0981,
+      "rmspe_baseline_weekday_promo": 0.1382,
+      "bias_baseline_weekday_promo": 0.0005,
+      "wape_model": 0.0818,
+      "rmspe_model": 0.1176,
+      "bias_model": -0.0012
+    }
+  ],
+  "test": {
+    "period": [
+      "2015-06-20",
+      "2015-07-31"
+    ],
+    "stores": 1115,
+    "store_days": 40282,
+    "total_sales": 281113498.0,
+    "baseline_weekday": {
+      "wape": 0.1889,
+      "rmspe": 0.2731,
+      "bias": 0.0814
+    },
+    "baseline_weekday_promo": {
+      "wape": 0.0981,
+      "rmspe": 0.1382,
+      "bias": 0.0005
+    },
+    "model": {
+      "wape": 0.0818,
+      "rmspe": 0.1176,
+      "bias": -0.0012
+    },
+    "chain_daily_total": {
+      "baseline_weekday_promo": {
+        "wape": 0.0559,
+        "rmspe": 0.0747,
+        "bias": 0.0005
+      },
+      "model": {
+        "wape": 0.0331,
+        "rmspe": 0.049,
+        "bias": -0.0012
+      }
+    },
+    "per_store_wape": {
+      "median": 0.0776,
+      "share_of_stores_under_10pct": 0.8332,
+      "share_of_stores_over_20pct": 0.0063,
+      "share_of_stores_where_model_beats_baseline": 0.8816
+    },
+    "example_store": {
+      "store": 760,
+      "wape": 0.0776
+    }
+  }
+}
